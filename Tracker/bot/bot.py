@@ -90,8 +90,11 @@ async def cmd_potd(update: Update, context: ContextTypes.DEFAULT_TYPE):
 async def cmd_test(update: Update, context: ContextTypes.DEFAULT_TYPE):
     """Write a test entry to test_connection.md to verify bot→repo pipeline."""
     try:
-        append_test_entry()
-        await update.message.reply_text("✅ Test entry appended to `test_connection.md`", parse_mode="Markdown")
+        commit_msg = append_test_entry()
+        await update.message.reply_text(
+            f"✅ Logged & committed!\n\n`{commit_msg}`",
+            parse_mode="Markdown",
+        )
     except Exception as e:
         logger.error("Test command failed: %s", e)
         await update.message.reply_text(f"⚠️ Failed:\n`{e}`", parse_mode="Markdown")
