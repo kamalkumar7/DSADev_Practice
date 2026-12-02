@@ -62,6 +62,8 @@ def _local_commit(file_path: Path, commit_msg: str) -> None:
     )
     if result.returncode != 0:
         raise RuntimeError(result.stderr.strip())
+    # Pull remote changes before pushing to avoid rejected push on diverged history
+    subprocess.run(["git", "-C", str(REPO_ROOT), "pull", "--rebase"], check=True)
     push = subprocess.run(
         ["git", "-C", str(REPO_ROOT), "push"],
         capture_output=True, text=True,
