@@ -4,6 +4,7 @@ from pathlib import Path
 
 
 DSA_MD = Path(__file__).parent.parent / "dsa.md"
+TEST_MD = Path(__file__).parent.parent / "test_connection.md"
 REPO_ROOT = Path(__file__).parent.parent.parent
 
 
@@ -23,6 +24,13 @@ def append_potd_entry(potd: dict) -> None:
     )
     with open(DSA_MD, "a", encoding="utf-8") as f:
         f.write(entry)
+
+
+def append_test_entry() -> None:
+    now = datetime.now().strftime("%d-%b-%Y %H:%M:%S")
+    line = f"- ✅ Bot connection test at {now}\n"
+    with open(TEST_MD, "a", encoding="utf-8") as f:
+        f.write(line)
 
 
 def git_commit(potd: dict) -> str:

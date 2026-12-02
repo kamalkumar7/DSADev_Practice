@@ -12,7 +12,7 @@ from telegram.ext import (
 )
 
 from potd_fetcher import fetch_potd
-from git_logger import append_potd_entry, git_commit
+from git_logger import append_potd_entry, git_commit, append_test_entry
 
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
@@ -87,9 +87,20 @@ async def cmd_potd(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
 
 @_owner_only
+async def cmd_test(update: Update, context: ContextTypes.DEFAULT_TYPE):
+    """Write a test entry to test_connection.md to verify bot→repo pipeline."""
+    try:
+        append_test_entry()
+        await update.message.reply_text("✅ Test entry appended to `test_connection.md`", parse_mode="Markdown")
+    except Exception as e:
+        logger.error("Test command failed: %s", e)
+        await update.message.reply_text(f"⚠️ Failed:\n`{e}`", parse_mode="Markdown")
+
+
+@_owner_only
 async def cmd_start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await update.message.reply_text(
-        "👋 DSA Tracker Bot active!\n\nI'll ping you daily at 9 AM IST with the LeetCode POTD.\nYou can also type /potd anytime to log manually."
+        "👋 DSA Tracker Bot active!\n\nI'll ping you daily at 9 AM IST with the LeetCode POTD.\nYou can also type /potd anytime to log manually.\n/test — verify bot→repo connection"
     )
 
 
@@ -98,6 +109,7 @@ def main():
 
     app.add_handler(CommandHandler("start", cmd_start))
     app.add_handler(CommandHandler("potd", cmd_potd))
+    app.add_handler(CommandHandler("test", cmd_test))
     app.add_handler(CallbackQueryHandler(potd_callback, pattern="^potd_"))
 
     # Schedule daily job at 03:30 UTC (09:00 IST)
