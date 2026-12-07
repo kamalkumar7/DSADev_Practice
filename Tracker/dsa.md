@@ -29,3 +29,9 @@
 | # | Platform | Problem | Difficulty | Topic | Status |
 |---|----------|---------|------------|-------|--------|
 | 1 | LeetCode | [3561. Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | 🟡 Medium | String, Stack, Simulation | ✅ Solved |
+
+## 07-Dec-2026
+
+| # | Platform | Problem | Difficulty | Topic | Status |
+|---|----------|---------|------------|-------|--------|
+| 1 | LeetCode | [2086. Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | 🟡 Medium | String, Dynamic Programming, Greedy | ✅ Solved |
