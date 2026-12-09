@@ -41,3 +41,9 @@
 | # | Platform | Problem | Difficulty | Topic | Status |
 |---|----------|---------|------------|-------|--------|
 | 1 | LeetCode | [2256. Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | 🟡 Medium | Array, Prefix Sum | ✅ Solved |
+
+## 09-Dec-2026
+
+| # | Platform | Problem | Difficulty | Topic | Status |
+|---|----------|---------|------------|-------|--------|
+| 1 | LeetCode | [2301. Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/) | 🔴 Hard | Array, Hash Table, String, String Matching | ✅ Solved |
