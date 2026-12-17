@@ -89,3 +89,9 @@
 | # | Platform | Problem | Difficulty | Topic | Status |
 |---|----------|---------|------------|-------|--------|
 | 1 | LeetCode | [3738. Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | 🟡 Medium | Array, Dynamic Programming | ✅ Solved |
+
+## 17-Dec-2026
+
+| # | Platform | Problem | Difficulty | Topic | Status |
+|---|----------|---------|------------|-------|--------|
+| 1 | LeetCode | [3872. Longest Arithmetic Sequence After Changing At Most One Element](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/) | 🟡 Medium | Array, Enumeration | ✅ Solved |
