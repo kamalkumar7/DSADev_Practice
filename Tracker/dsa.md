@@ -113,3 +113,9 @@
 | # | Platform | Problem | Difficulty | Topic | Status |
 |---|----------|---------|------------|-------|--------|
 | 1 | LeetCode | [3545. Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | 🟢 Easy | Hash Table, String, Greedy, Sorting, Counting | ✅ Solved |
+
+## 22-Dec-2026
+
+| # | Platform | Problem | Difficulty | Topic | Status |
+|---|----------|---------|------------|-------|--------|
+| 1 | LeetCode | [3545. Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | 🟢 Easy | Hash Table, String, Greedy, Sorting, Counting | ✅ Solved |
