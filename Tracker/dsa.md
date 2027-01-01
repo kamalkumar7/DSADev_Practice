@@ -143,3 +143,9 @@
 | # | Platform | Problem | Difficulty | Topic | Status |
 |---|----------|---------|------------|-------|--------|
 | 1 | LeetCode | [2053. Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | 🟢 Easy | Array, Hash Table, String, Counting | ✅ Solved |
+
+## 01-Jan-2027
+
+| # | Platform | Problem | Difficulty | Topic | Status |
+|---|----------|---------|------------|-------|--------|
+| 1 | LeetCode | [278. First Bad Version](https://leetcode.com/problems/first-bad-version/) | 🟢 Easy | Binary Search, Interactive | ✅ Solved |
