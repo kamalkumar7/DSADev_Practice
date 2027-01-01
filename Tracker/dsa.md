@@ -149,3 +149,9 @@
 | # | Platform | Problem | Difficulty | Topic | Status |
 |---|----------|---------|------------|-------|--------|
 | 1 | LeetCode | [278. First Bad Version](https://leetcode.com/problems/first-bad-version/) | 🟢 Easy | Binary Search, Interactive | ✅ Solved |
+
+## 01-Jan-2027
+
+| # | Platform | Problem | Difficulty | Topic | Status |
+|---|----------|---------|------------|-------|--------|
+| 1 | LeetCode | [278. First Bad Version](https://leetcode.com/problems/first-bad-version/) | 🟢 Easy | Binary Search, Interactive | ✅ Solved |
